@@ -3,10 +3,14 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import "ol/ol.css";
+
+import { LocationProvider }
+from "./context/LocationContext";
+
 createRoot(document.getElementById('root')!).render(
-  <>
+  <LocationProvider>
     <App />
-  </>
+  </LocationProvider>
     
   
 )

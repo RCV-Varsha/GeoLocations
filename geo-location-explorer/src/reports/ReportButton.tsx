@@ -1,11 +1,11 @@
 import { pdf } from "@react-pdf/renderer";
 import LocationReport from "../reports/LocationReport";
-import locationsData from "../data/locations.json";
+import { useLocations }from "../context/LocationContext";
 import { captureMap } from "../utils/captureMap";
 
 export default function ReportButton() {
-  const points =
-    locationsData.data.points_50km;
+
+    const { points } =useLocations();
 
   const handleDownload = async () => {
     try {

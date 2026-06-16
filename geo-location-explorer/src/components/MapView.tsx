@@ -12,7 +12,7 @@ import VectorLayer from "ol/layer/Vector";
 import Feature from "ol/Feature";
 import Point from "ol/geom/Point";
 
-import locationsData from "../data/locations.json";
+import { useLocations }from "../context/LocationContext";
 
 import Style from "ol/style/Style";
 import CircleStyle from "ol/style/Circle";
@@ -21,16 +21,21 @@ import Stroke from "ol/style/Stroke";
 
 import { boundingExtent } from "ol/extent";
 
+import Select from "ol/interaction/Select";
+import { click } from "ol/events/condition";
+
 export default function MapView() {
   const mapRef = useRef<HTMLDivElement>(null);
+  const { points,setSelectedLocation } = useLocations();  
+
 
   useEffect(() => {
     if (!mapRef.current) return;
+     if (points.length === 0) return;
+console.log(points);
+console.log(points.length);
 
-console.log(locationsData);
-console.log(locationsData.data.points_50km.length);
-
-    const features = locationsData.data.points_50km.map((location) => {
+    const features = points.map((location) => {
       const [lon, lat] = location.geom.coordinates;
       return new Feature({
         geometry: new Point(fromLonLat([lon, lat])),
@@ -43,11 +48,15 @@ console.log(locationsData.data.points_50km.length);
 
 console.log("Features:", features.length);
 
-const coordinates = locationsData.data.points_50km.map(location =>
+const coordinates = points.map(location =>
   fromLonLat(location.geom.coordinates)
 );
 
 const extent = boundingExtent(coordinates);
+
+console.log("Points:", points.length);
+console.log("Coordinates:", coordinates.length);
+console.log("Extent:", extent);
 
     const vectorSource = new VectorSource({
       features,
@@ -89,15 +98,45 @@ const extent = boundingExtent(coordinates);
       }),
     });
 
-map.getView().fit(extent, {
-  padding: [50, 50, 50, 50],
-  maxZoom: 11,
-});
+if (coordinates.length > 0) {
+  map.getView().fit(extent, {
+    padding: [50, 50, 50, 50],
+    maxZoom: 11,
+  });
+}
+
+const select =
+  new Select({
+    condition: click,
+  });
+
+map.addInteraction(select);
+select.on(
+  "select",
+  (event) => {
+
+    const feature =
+      event.selected[0];
+
+    if (!feature) return;
+
+    setSelectedLocation({
+      name:
+        feature.get("name"),
+
+      place:
+        feature.get("place"),
+
+      distance:
+        feature.get("distance"),
+    });
+  }
+);
 
     return () => {
       map.setTarget(undefined);
     };
-  }, []);
+  }, [points]);
 
 
   return (
