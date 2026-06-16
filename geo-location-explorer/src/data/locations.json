@@ -1,0 +1,1376 @@
+{
+    "status": "success",
+    "data": {
+        "AOI_points": [],
+        "buffer_points": [],
+        "points_50km": [
+            {
+                "name": "Udhana",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8397743,
+                        21.1650911
+                    ]
+                },
+                "distance_km": "5.25"
+            },
+            {
+                "name": "Salabatpura",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8325641,
+                        21.1917444
+                    ]
+                },
+                "distance_km": "6.68"
+            },
+            {
+                "name": "Bhestan",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8579785,
+                        21.1238822
+                    ]
+                },
+                "distance_km": "6.83"
+            },
+            {
+                "name": "Delhi Gate",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8387634,
+                        21.2029722
+                    ]
+                },
+                "distance_km": "8.07"
+            },
+            {
+                "name": "Dindoli",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8724865,
+                        21.1523213
+                    ]
+                },
+                "distance_km": "8.09"
+            },
+            {
+                "name": "Pancharatna Garden",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8466538,
+                        21.199533
+                    ]
+                },
+                "distance_km": "8.26"
+            },
+            {
+                "name": "Surat",
+                "place": "city",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8317058,
+                        21.2094892
+                    ]
+                },
+                "distance_km": "8.32"
+            },
+            {
+                "name": "Ruchi",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7160811,
+                        21.1822109
+                    ]
+                },
+                "distance_km": "9.33"
+            },
+            {
+                "name": "Mini Bazar",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8512421,
+                        21.2103907
+                    ]
+                },
+                "distance_km": "9.50"
+            },
+            {
+                "name": "Dumas",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.712561,
+                        21.0878845
+                    ]
+                },
+                "distance_km": "10.51"
+            },
+            {
+                "name": "Hirabag",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8629914,
+                        21.2158965
+                    ]
+                },
+                "distance_km": "10.74"
+            },
+            {
+                "name": "Sachin",
+                "place": "city",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8804684,
+                        21.0853301
+                    ]
+                },
+                "distance_km": "10.88"
+            },
+            {
+                "name": "Sachin",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8790065,
+                        21.0783986
+                    ]
+                },
+                "distance_km": "11.23"
+            },
+            {
+                "name": "Amroli",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8505771,
+                        21.2375488
+                    ]
+                },
+                "distance_km": "11.98"
+            },
+            {
+                "name": "Vanz",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9034867,
+                        21.0920751
+                    ]
+                },
+                "distance_km": "12.55"
+            },
+            {
+                "name": "Yogi chowk",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8886881,
+                        21.2147606
+                    ]
+                },
+                "distance_km": "12.57"
+            },
+            {
+                "name": "Barbodhan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7079225,
+                        21.2213464
+                    ]
+                },
+                "distance_km": "12.59"
+            },
+            {
+                "name": "Chhaprabhatha",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8402919,
+                        21.2541867
+                    ]
+                },
+                "distance_km": "13.22"
+            },
+            {
+                "name": "Karankhat",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8281753,
+                        21.0252692
+                    ]
+                },
+                "distance_km": "13.42"
+            },
+            {
+                "name": "Ambheta",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7454881,
+                        21.2617244
+                    ]
+                },
+                "distance_km": "14.17"
+            },
+            {
+                "name": "Sarthana Jakatnaka",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9008193,
+                        21.2301328
+                    ]
+                },
+                "distance_km": "14.63"
+            },
+            {
+                "name": "Umbhrat",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7366138,
+                        21.015079
+                    ]
+                },
+                "distance_km": "15.37"
+            },
+            {
+                "name": "Hazira",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6466021,
+                        21.0956055
+                    ]
+                },
+                "distance_km": "16.30"
+            },
+            {
+                "name": "Sunwali",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6399578,
+                        21.1693102
+                    ]
+                },
+                "distance_km": "16.41"
+            },
+            {
+                "name": "Maroli",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8873604,
+                        21.0211962
+                    ]
+                },
+                "distance_km": "16.49"
+            },
+            {
+                "name": "Chalthan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9609878,
+                        21.1545559
+                    ]
+                },
+                "distance_km": "17.26"
+            },
+            {
+                "name": "Laskana",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9265594,
+                        21.2494172
+                    ]
+                },
+                "distance_km": "18.05"
+            },
+            {
+                "name": "Suvali Beach",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6199695,
+                        21.1644912
+                    ]
+                },
+                "distance_km": "18.37"
+            },
+            {
+                "name": "Pinjarat",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6652803,
+                        21.256555
+                    ]
+                },
+                "distance_km": "18.48"
+            },
+            {
+                "name": "Gothangam",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8792922,
+                        21.2951204
+                    ]
+                },
+                "distance_km": "19.01"
+            },
+            {
+                "name": "Palsana",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.978046,
+                        21.0859408
+                    ]
+                },
+                "distance_km": "19.99"
+            },
+            {
+                "name": "Dhaman",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9352699,
+                        21.0136804
+                    ]
+                },
+                "distance_km": "20.37"
+            },
+            {
+                "name": "Bhandut",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6655889,
+                        21.2810435
+                    ]
+                },
+                "distance_km": "20.41"
+            },
+            {
+                "name": "Sandhier",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8232717,
+                        21.3290522
+                    ]
+                },
+                "distance_km": "20.85"
+            },
+            {
+                "name": "Delad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8727217,
+                        21.3183525
+                    ]
+                },
+                "distance_km": "21.06"
+            },
+            {
+                "name": "Makhinga",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9876613,
+                        21.0811205
+                    ]
+                },
+                "distance_km": "21.11"
+            },
+            {
+                "name": "Sayan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8856574,
+                        21.3182421
+                    ]
+                },
+                "distance_km": "21.60"
+            },
+            {
+                "name": "Olpad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7516479,
+                        21.3360054
+                    ]
+                },
+                "distance_km": "21.90"
+            },
+            {
+                "name": "Kamrej",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.948269,
+                        21.2797773
+                    ]
+                },
+                "distance_km": "21.98"
+            },
+            {
+                "name": "Kathor",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.94037,
+                        21.2884575
+                    ]
+                },
+                "distance_km": "22.09"
+            },
+            {
+                "name": "Kundiyana",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6689967,
+                        21.3149146
+                    ]
+                },
+                "distance_km": "23.16"
+            },
+            {
+                "name": "Jalalpore",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.897892,
+                        20.9484948
+                    ]
+                },
+                "distance_km": "23.98"
+            },
+            {
+                "name": "Matwad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8303574,
+                        20.922312
+                    ]
+                },
+                "distance_km": "24.65"
+            },
+            {
+                "name": "Navsari",
+                "place": "city",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9323831,
+                        20.952407
+                    ]
+                },
+                "distance_km": "25.42"
+            },
+            {
+                "name": "Ghaludi",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9239584,
+                        21.3386495
+                    ]
+                },
+                "distance_km": "25.49"
+            },
+            {
+                "name": "Amadpore",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9627704,
+                        20.9740869
+                    ]
+                },
+                "distance_km": "25.51"
+            },
+            {
+                "name": "Ena",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0375366,
+                        21.1004395
+                    ]
+                },
+                "distance_km": "25.59"
+            },
+            {
+                "name": "Vijalpur",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9131518,
+                        20.9339624
+                    ]
+                },
+                "distance_km": "26.14"
+            },
+            {
+                "name": "Bhatgam",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7415399,
+                        21.375122
+                    ]
+                },
+                "distance_km": "26.35"
+            },
+            {
+                "name": "Kabilpore",
+                "place": "suburb",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9547023,
+                        20.9522862
+                    ]
+                },
+                "distance_km": "26.80"
+            },
+            {
+                "name": "Eru",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9102287,
+                        20.9223191
+                    ]
+                },
+                "distance_km": "27.15"
+            },
+            {
+                "name": "Dandi",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.805908,
+                        20.8905713
+                    ]
+                },
+                "distance_km": "27.92"
+            },
+            {
+                "name": "Pipodara",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9583181,
+                        21.3482898
+                    ]
+                },
+                "distance_km": "28.38"
+            },
+            {
+                "name": "Mota",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0682073,
+                        21.1727852
+                    ]
+                },
+                "distance_km": "28.54"
+            },
+            {
+                "name": "Karjan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0086542,
+                        21.3071902
+                    ]
+                },
+                "distance_km": "28.69"
+            },
+            {
+                "name": "Aat",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8623462,
+                        20.8863926
+                    ]
+                },
+                "distance_km": "29.20"
+            },
+            {
+                "name": "Hansapore",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9237095,
+                        20.9046628
+                    ]
+                },
+                "distance_km": "29.53"
+            },
+            {
+                "name": "Sevni",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.071849,
+                        21.2235184
+                    ]
+                },
+                "distance_km": "30.08"
+            },
+            {
+                "name": "Ghala",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0355459,
+                        21.2968419
+                    ]
+                },
+                "distance_km": "30.23"
+            },
+            {
+                "name": "Koba",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7685219,
+                        21.4261817
+                    ]
+                },
+                "distance_km": "31.53"
+            },
+            {
+                "name": "Kim",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9237693,
+                        21.4037337
+                    ]
+                },
+                "distance_km": "31.85"
+            },
+            {
+                "name": "Pardi Zankri",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6806772,
+                        21.4212424
+                    ]
+                },
+                "distance_km": "33.07"
+            },
+            {
+                "name": "Vedchha",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9380553,
+                        20.8751288
+                    ]
+                },
+                "distance_km": "33.12"
+            },
+            {
+                "name": "Bardoli",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1135988,
+                        21.1220023
+                    ]
+                },
+                "distance_km": "33.14"
+            },
+            {
+                "name": "Vihan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1031854,
+                        21.2261623
+                    ]
+                },
+                "distance_km": "33.28"
+            },
+            {
+                "name": "Sahol",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.820361,
+                        21.443306
+                    ]
+                },
+                "distance_km": "33.40"
+            },
+            {
+                "name": "Onjal",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.846543,
+                        20.8416967
+                    ]
+                },
+                "distance_km": "33.73"
+            },
+            {
+                "name": "Ilav",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7990801,
+                        21.4484514
+                    ]
+                },
+                "distance_km": "33.87"
+            },
+            {
+                "name": "Shampura",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1079204,
+                        21.2435389
+                    ]
+                },
+                "distance_km": "34.33"
+            },
+            {
+                "name": "Bodhan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0892181,
+                        21.2856259
+                    ]
+                },
+                "distance_km": "34.38"
+            },
+            {
+                "name": "Chijgam",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8787732,
+                        20.8323417
+                    ]
+                },
+                "distance_km": "35.42"
+            },
+            {
+                "name": "Munjlav",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0796708,
+                        21.3218013
+                    ]
+                },
+                "distance_km": "35.57"
+            },
+            {
+                "name": "Ancheli",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.940918,
+                        20.8466157
+                    ]
+                },
+                "distance_km": "36.09"
+            },
+            {
+                "name": "Sunavkharad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8208857,
+                        21.4811522
+                    ]
+                },
+                "distance_km": "37.59"
+            },
+            {
+                "name": "Sunev Kalla",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8322759,
+                        21.4805631
+                    ]
+                },
+                "distance_km": "37.62"
+            },
+            {
+                "name": "Kantiyajal",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.6783305,
+                        21.4665015
+                    ]
+                },
+                "distance_km": "37.87"
+            },
+            {
+                "name": "Usker",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0978206,
+                        21.3393573
+                    ]
+                },
+                "distance_km": "38.22"
+            },
+            {
+                "name": "Mahuva",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1388718,
+                        21.0180294
+                    ]
+                },
+                "distance_km": "38.27"
+            },
+            {
+                "name": "Andhkeshwar",
+                "place": "locality",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9515089,
+                        20.8239215
+                    ]
+                },
+                "distance_km": "38.83"
+            },
+            {
+                "name": "Kosamba",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9518617,
+                        21.4666151
+                    ]
+                },
+                "distance_km": "39.39"
+            },
+            {
+                "name": "Amalsad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9561035,
+                        20.8156468
+                    ]
+                },
+                "distance_km": "39.87"
+            },
+            {
+                "name": "Kevadia",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1472445,
+                        21.2947722
+                    ]
+                },
+                "distance_km": "40.24"
+            },
+            {
+                "name": "àªàª¾àªªàª°à«àª¯àª¾",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0489647,
+                        20.8634035
+                    ]
+                },
+                "distance_km": "40.63"
+            },
+            {
+                "name": "Nani Naroli",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0979556,
+                        21.3805132
+                    ]
+                },
+                "distance_km": "41.00"
+            },
+            {
+                "name": "Vadesiya",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1476787,
+                        21.3223891
+                    ]
+                },
+                "distance_km": "41.65"
+            },
+            {
+                "name": "Rayama",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8183468,
+                        21.5183051
+                    ]
+                },
+                "distance_km": "41.67"
+            },
+            {
+                "name": "Vaghvan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.7575049,
+                        21.5172096
+                    ]
+                },
+                "distance_km": "41.67"
+            },
+            {
+                "name": "Areth",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.164212,
+                        21.3073128
+                    ]
+                },
+                "distance_km": "42.42"
+            },
+            {
+                "name": "Gandeva",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.079887,
+                        20.865059
+                    ]
+                },
+                "distance_km": "42.65"
+            },
+            {
+                "name": "Endhal",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.0584287,
+                        20.844679
+                    ]
+                },
+                "distance_km": "42.85"
+            },
+            {
+                "name": "Hathuran",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9669109,
+                        21.5006775
+                    ]
+                },
+                "distance_km": "43.47"
+            },
+            {
+                "name": "Valnar",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8408788,
+                        21.5347078
+                    ]
+                },
+                "distance_km": "43.68"
+            },
+            {
+                "name": "Rohit village",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.860534,
+                        21.5359454
+                    ]
+                },
+                "distance_km": "44.08"
+            },
+            {
+                "name": "Dungri",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.124398,
+                        21.4030687
+                    ]
+                },
+                "distance_km": "44.71"
+            },
+            {
+                "name": "Kadod",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.2188071,
+                        21.217142
+                    ]
+                },
+                "distance_km": "44.75"
+            },
+            {
+                "name": "Bilimora",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9693451,
+                        20.7671693
+                    ]
+                },
+                "distance_km": "45.33"
+            },
+            {
+                "name": "Madhi",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.2401363,
+                        21.1437958
+                    ]
+                },
+                "distance_km": "46.20"
+            },
+            {
+                "name": "Kalam",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8589033,
+                        21.5574204
+                    ]
+                },
+                "distance_km": "46.41"
+            },
+            {
+                "name": "Panoli",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.975339,
+                        21.5340622
+                    ]
+                },
+                "distance_km": "47.20"
+            },
+            {
+                "name": "Jogwad",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1674472,
+                        20.8831686
+                    ]
+                },
+                "distance_km": "48.18"
+            },
+            {
+                "name": "Mangrol",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8565391,
+                        21.575642
+                    ]
+                },
+                "distance_km": "48.37"
+            },
+            {
+                "name": "Hansot",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.8101435,
+                        21.5858279
+                    ]
+                },
+                "distance_km": "49.11"
+            },
+            {
+                "name": "Joravasan",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        72.9709219,
+                        20.7307067
+                    ]
+                },
+                "distance_km": "49.12"
+            },
+            {
+                "name": "Valod",
+                "place": "town",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.2615399,
+                        21.0488646
+                    ]
+                },
+                "distance_km": "49.54"
+            },
+            {
+                "name": "Kangvai",
+                "place": "village",
+                "is_in": null,
+                "geom": {
+                    "type": "Point",
+                    "coordinates": [
+                        73.1741215,
+                        20.8683905
+                    ]
+                },
+                "distance_km": "49.72"
+            }
+        ],
+        "nearest_point": null
+    },
+    "error": null
+}
