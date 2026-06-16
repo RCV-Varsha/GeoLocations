@@ -1,0 +1,62 @@
+[
+  {
+    "yearMonth": "1994-01",
+    "minTemperature": 6.2,
+    "maxTemperature": 23.5
+  },
+  {
+    "yearMonth": "1994-02",
+    "minTemperature": 12.8,
+    "maxTemperature": 31.7
+  },
+  {
+    "yearMonth": "1994-03",
+    "minTemperature": 18.5,
+    "maxTemperature": 34.2
+  },
+  {
+    "yearMonth": "1994-04",
+    "minTemperature": 21.1,
+    "maxTemperature": 35.3
+  },
+  {
+    "yearMonth": "1994-05",
+    "minTemperature": 20.4,
+    "maxTemperature": 33.8
+  },
+  {
+    "yearMonth": "1994-06",
+    "minTemperature": 17.2,
+    "maxTemperature": 31.4
+  },
+  {
+    "yearMonth": "1994-07",
+    "minTemperature": 13.5,
+    "maxTemperature": 28.7
+  },
+  {
+    "yearMonth": "1994-08",
+    "minTemperature": 9.8,
+    "maxTemperature": 24.9
+  },
+  {
+    "yearMonth": "1994-09",
+    "minTemperature": 5.7,
+    "maxTemperature": 23.1
+  },
+  {
+    "yearMonth": "1994-10",
+    "minTemperature": 8.4,
+    "maxTemperature": 27.5
+  },
+  {
+    "yearMonth": "1994-11",
+    "minTemperature": 14.6,
+    "maxTemperature": 32.8
+  },
+  {
+    "yearMonth": "1994-12",
+    "minTemperature": 19.7,
+    "maxTemperature": 34.5
+  }
+]

@@ -121,9 +121,10 @@ const styles = StyleSheet.create({
 interface Props {
   points: any[];
    mapImage: string;
+   chartImage: string;
 }
 
-export default function LocationReport({ points , mapImage}: Props) {
+export default function LocationReport({ points , mapImage,chartImage}: Props) {
   const cities = points.filter(
   p => p.place === "city"
 ).length;
@@ -237,6 +238,46 @@ return (
         }
       />
     </Page>
+
+ {/* Chart-Bar Chart */}
+<Page
+  size="A4"
+  style={styles.page}
+>
+  <Text style={styles.title}>
+    Temperature Analysis
+  </Text>
+
+<Text style={styles.description}>
+  The following chart illustrates the monthly minimum and
+  maximum temperature distribution for the selected study
+  area during the year 1994. The visualization highlights
+  seasonal temperature variability and provides an overview
+  of climatic conditions observed throughout the year.
+</Text>
+
+  <Image
+    src={chartImage}
+    style={{
+      width: "100%",
+      height: 450,
+      marginTop: 15,
+    }}
+  />
+
+  <Text
+    fixed
+    style={{
+      position: "absolute",
+      bottom: 15,
+      right: 20,
+      fontSize: 10,
+    }}
+    render={({ pageNumber, totalPages }) =>
+      `Page ${pageNumber} of ${totalPages}`
+    }
+  />
+</Page>
 
     {/* Table Pages */}
     {pages.map((pageRows, pageIndex) => (

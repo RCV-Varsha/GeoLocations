@@ -2,7 +2,7 @@ import { pdf } from "@react-pdf/renderer";
 import LocationReport from "../reports/LocationReport";
 import { useLocations }from "../context/LocationContext";
 import { captureMap } from "../utils/captureMap";
-
+import { captureChart } from "../utils/captureChart";
 export default function ReportButton() {
 
     const { points } =useLocations();
@@ -10,12 +10,14 @@ export default function ReportButton() {
   const handleDownload = async () => {
     try {
       const mapImage = await captureMap();
-
+      const chartImage =
+  await captureChart();
       const blob = await pdf(
         <LocationReport
-          points={points}
-          mapImage={mapImage}
-        />
+  points={points}
+  mapImage={mapImage}
+  chartImage={chartImage}
+/>
       ).toBlob();
 
       const url = URL.createObjectURL(blob);
